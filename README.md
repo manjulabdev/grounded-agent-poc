@@ -29,6 +29,7 @@ Each external service is used only when its URL is set. With none set, everythin
 npm install
 npm test            # unit tests + agent-loop tests + golden set (offline, no API key)
 npm run eval        # golden set report, offline model
+npm run demo        # narrated walk-through of every guarantee (add -- --step to pause between scenes)
 npm run dev         # API on http://localhost:3000, sample documents loaded at start
 ```
 

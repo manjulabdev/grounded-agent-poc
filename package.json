@@ -18,6 +18,7 @@
     "dev": "tsx src/main.ts",
     "test": "node --import tsx --test \"test/**/*.test.ts\"",
     "eval": "tsx src/eval/run-evals.ts",
+    "demo": "tsx src/demo.ts",
     "eval:live": "tsx src/eval/run-evals.ts --live"
   },
   "dependencies": {
