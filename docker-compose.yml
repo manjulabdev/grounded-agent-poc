@@ -1,0 +1,17 @@
+# Optional backing services. Without them the app runs fully in memory.
+# Start: docker compose up -d
+# Then:  OPENSEARCH_URL=http://localhost:9200 REDIS_URL=redis://localhost:6379 MONGO_URL=mongodb://localhost:27017/grounded_agent npm run dev
+services:
+  opensearch:
+    image: opensearchproject/opensearch:2
+    environment:
+      - discovery.type=single-node
+      - DISABLE_SECURITY_PLUGIN=true
+      - OPENSEARCH_JAVA_OPTS=-Xms512m -Xmx512m
+    ports: ["9200:9200"]
+  redis:
+    image: redis:7-alpine
+    ports: ["6379:6379"]
+  mongo:
+    image: mongo:7
+    ports: ["27017:27017"]

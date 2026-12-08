@@ -1,0 +1,5 @@
+{
+  "DEMO-101": { "description": "new patient visit, demo code", "fee": 120 },
+  "DEMO-102": { "description": "established patient visit, demo code", "fee": 85 },
+  "DEMO-201": { "description": "telehealth video visit, demo code", "fee": 80 }
+}
