@@ -1,5 +1,9 @@
 # Grounded agent PoC
 
+![Animated terminal recording of npm run demo: a cited answer, a role-blocked tool call, a refusal, a flagged prompt injection and a caught made-up quote](docs/demo.svg)
+
+<sub>Real output of `npm run demo` (offline model), replayed as an animation.</sub>
+
 A small NestJS + TypeScript service that answers staff questions from a practice's own documents. It is built around four guarantees:
 
 - **Grounded answers.** Every answer carries citations. The service checks each quote word for word against the passages it retrieved. An answer it can't support becomes a refusal.
